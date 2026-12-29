@@ -1,84 +1,82 @@
 
-<!-- 🌌 MAIN HEADER (REAL-TIME TYPING NAME) -->
 <h1 align="center">
   <img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&size=35&duration=3000&color=00F7FF&center=true&vCenter=true&width=700&lines=Kighaaaam+%7C+Benyelles+Ikram+Fadela;CS+%7C+Student" />
 </h1>
 
 ---
 
-<!-- 🤖 SYSTEM BOOT ANIMATION -->
 <p align="center">
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=18&duration=2000&color=39FF14&center=true&vCenter=true&width=500&lines=Initializing+system...;Loading+modules...;Exploring+AI+%26+ML...;Cybersecurity+interest+detected...;System+ready." />
 </p>
 
 ---
 
-# 🚀 Hey, I'm Kighaaaam "Benyelles Ikram Fadela"
+# Hey, I'm Kighaaaam "Benyelles Ikram Fadela"
 
 <p align="center">
-💻 Computer Science Student at ESI-SBA  
+Computer Science Student at ESI-SBA  
 </p>
 
 ---
 
-## 🌠 About Me
+## About Me
 
 hey i'm a dev who can't leave things alone until i understand how they actually work under the hood
 started out doing frontend and UI/UX, then got curious about what's happening behind the screen, so i moved to backend. and somewhere along the way **cybersecurity** took over. breaking stuff, then figuring out how to secure it? yeah, that's the one 
 
 i'm also getting into robotics, plus some AI/QUANTUM on the side 
 
-🎯 **goal:** survive the cys 
+**goal:** survive the cys 
 
-🌌 **long term:** no idea where this goes yet, but it's gonna be technical, complicated, and fun
-
----
-
-## 🧠 Currently Learning
-
-- 🔐 **Cybersecurity** (main focus rn)
-- ⚙️ **Backend & system design**
-- 🧩 **Algorithms & problem solving** (the grind never ends)
-- 🤖 **Robotics** (just started, still figuring it out)
-- 🧠 **AI & ML** (poking around)
+**long term:** no idea where this goes yet, but it's gonna be technical, complicated, and fun
 
 ---
 
-## 🧰 Tech Stack
+## Currently Learning
 
-### 💻 Languages
+- **Cybersecurity** (main focus rn)
+-  **Backend & system design**
+-  **Algorithms & problem solving** (the grind never ends)
+-  **Robotics** (just started, still figuring it out)
+-  **AI & ML** (poking around)
+
+---
+
+## Tech Stack
+
+### Languages
 <p align="center">
   <img src="https://skillicons.dev/icons?i=html,css,js,ts,python,java,dart,latex" />
 </p>
 
-### ⚙️ Frontend
+### Frontend
 <p align="center">
   <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,vite" />
 </p>
 
-### 🔧 Backend
+### Backend
 <p align="center">
   <img src="https://skillicons.dev/icons?i=nodejs,express" />
 </p>
 
-### 🗄️ Databases
+### Databases
 <p align="center">
   <img src="https://skillicons.dev/icons?i=mongodb" />
 </p>
 
-### 🛠️ Tools & Platforms
+### Tools & Platforms
 <p align="center">
   <img src="https://skillicons.dev/icons?i=git,github,docker,linux,vercel,postman,npm" />
 </p>
 
-### 🎨 Design & UI/UX
+### Design & UI/UX
 <p align="center">
   <img src="https://skillicons.dev/icons?i=figma,ps,ai,canva" />
 </p>
 
 ---
 
-## 📊 System Analytics
+## System Analytics
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=Fad-ikram&show_icons=true&theme=tokyonight" />
@@ -94,7 +92,7 @@ i'm also getting into robotics, plus some AI/QUANTUM on the side
 
 ---
 
-## 🐍 Contribution Activity
+## Contribution Activity
 
 <p align="center">
   <img src="https://github.com/Platane/snk/raw/output/github-contribution-grid-snake.svg" />
@@ -102,7 +100,7 @@ i'm also getting into robotics, plus some AI/QUANTUM on the side
 
 ---
 
-## 🛰️ Transmission Channels
+## Transmission Channels
 
 <p align="center">
 
@@ -113,11 +111,4 @@ i'm also getting into robotics, plus some AI/QUANTUM on the side
 
 ---
 
-## 🚀 Fun Zone
-
-💡 I like building things that feel like **spaceship control panels**, not just simple apps  
-🤖 Interested in systems that **think, react, and evolve**  
-🌌 Always exploring the unknown side of technology  
-
----
 
